@@ -1,0 +1,45 @@
+# Test output directories — generated per-run by the skill in the user's CWD,
+# never inside the skill repo. Listed here for safety in case a contributor
+# accidentally runs the skill from inside the repo while testing changes.
+testing-reports/
+*.testing-report
+*.testing-cache
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local-only working files
+NOTES.md
+TODO.md
+SCRATCH.md
+.env
+.env.local
+
+# Build / packaging artifacts (in case the skill is ever bundled)
+build/
+dist/
+*.tar.gz
+*.zip
